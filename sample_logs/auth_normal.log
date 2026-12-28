@@ -1,0 +1,5 @@
+Dec 27 07:58:01 web01 sshd[900]: Accepted publickey for deploy from 192.0.2.10 port 50000 ssh2
+Dec 27 09:12:33 web01 sshd[901]: Accepted publickey for alice from 192.0.2.22 port 50001 ssh2
+Dec 27 12:40:09 web01 sshd[902]: Accepted publickey for deploy from 192.0.2.10 port 50002 ssh2
+Dec 27 09:13:02 web01 sshd[3001]: Failed password for alice from 192.0.2.22 port 50111 ssh2
+Dec 27 09:20:15 web01 sudo:    alice : TTY=pts/2 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
