@@ -48,6 +48,17 @@ python -m log_analyzer /var/log/auth.log -o report.md
 python -m log_analyzer sample_logs/auth_attack.log --no-ai
 ```
 
+Sample output (`--no-ai`):
+
+```
+## Rule-Based Alerts
+- 🔴 CRITICAL login-after-brute-force: Successful login as 'admin' from 203.0.113.45 after repeated failures - possible compromised account
+- 🟠 HIGH ssh-brute-force: 12 failed SSH logins from 203.0.113.45 against 6 account(s)
+- 🟠 HIGH risky-sudo: 'admin' ran a risky command as root: /usr/bin/cat /etc/shadow
+- 🟠 HIGH privilege-grant: User 'sysupdate' added to privileged group 'sudo'
+- 🟡 MEDIUM new-account: New user account created: sysupdate
+```
+
 ## How it works
 
 ```
